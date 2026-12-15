@@ -1,0 +1,5 @@
+<dataset>
+    <Usuario id="1" nombre="Ana Perez" email="ana@example.com" password="claveSegura1" />
+    <Usuario id="2" nombre="Carlos Lopez" email="carlos@example.com" password="claveCarlos1" />
+    <Usuario id="3" nombre="Luis Garcia" email="luis@example.com" password="claveNueva1" />
+</dataset>
